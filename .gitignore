@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+chroma_db/
+.git/
+bike_agent.db
+.DS_Store
+Thumbs.db
