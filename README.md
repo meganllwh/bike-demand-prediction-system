@@ -146,11 +146,10 @@ Both databases use persistent Docker volumes to retain stored data when containe
 
 ## 9. Docker Hub Images
 The application images are published on Docker Hub:
-**Backend Repository:** 
-https://hub.docker.com/r/meganllwh/bike-backend
 
-**Frontend Repository:** 
-https://hub.docker.com/r/meganllwh/bike-frontend
+**Backend Repository:** https://hub.docker.com/r/meganllwh/bike-backend
+
+**Frontend Repository:** https://hub.docker.com/r/meganllwh/bike-frontend
 
 The images can be downloaded using:
 ```bash
