@@ -39,10 +39,10 @@ Before running the application, install:
 - Docker Compose (included with Docker Desktop)
 - A Google Gemini API key
 
-# 5. Environment Configuration
+## 5. Environment Configuration
 The application requires a Gemini API key for LLM-based document question answering and AI Agent functionality.
 
-A template file named .env.example is provided in the project root.
+A template file named `.env.example` is provided in the project root.
 
 Step 1: Create the environment file
 - Copy .env.example and rename the copied file to .env.
@@ -61,7 +61,7 @@ Create the `.env` file as described in Section 5.
 
 # Step 3: Download the Docker images
 Run:
-    docker compose pull
+    `docker compose pull`
 This downloads the published frontend and backend images from Docker Hub.
 
 # Step 4: Start the application
