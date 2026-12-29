@@ -1,6 +1,6 @@
 # AI-Powered Bike Sharing Demand Prediction and Advisory System
 
-# 1. Project Overview
+## 1. Project Overview
 This project is a full-stack AI-powered bike-sharing application that combines machine learning, Retrieval-Augmented Generation (RAG) and an AI Agent to provide bike-sharing demand predictions and knowledge-based assistance.
 
 The application provides three main functionalities:
@@ -10,7 +10,7 @@ The application provides three main functionalities:
 
 The application uses Streamlit for the frontend, FastAPI for the backend, MongoDB for storing interaction records and ChromaDB for storing document embeddings. Docker and Docker Compose are used to containerise and manage the application services.
 
-# 2. System Architecture
+## 2. System Architecture
 The application consists of three main services:
 1. **Frontend:** Streamlit provides the user interface.
 2. **Backend:** FastAPI handles API requests, machine learning predictions, RAG operations and AI Agent interactions.
@@ -18,7 +18,7 @@ The application consists of three main services:
 
 The frontend communicates with the backend through HTTP requests. The backend processes requests using the appropriate model or AI component and returns the results to the frontend.
 
-# 3. Technologies Used
+## 3. Technologies Used
 - Frontend: Streamlit 
 - Backend: FastAPI 
 - Programming Language: Python 
@@ -33,7 +33,7 @@ The frontend communicates with the backend through HTTP requests. The backend pr
 - Containerisation: Docker 
 - Multi-container Management: Docker Compose 
 
-# 4. Prerequisites
+## 4. Prerequisites
 Before running the application, install:
 - Docker Desktop
 - Docker Compose (included with Docker Desktop)
@@ -51,17 +51,24 @@ Step 2: Add your Gemini API key
 - Open .env and replace the `your_gemini_api_key_here` with your own API key:
 GEMINI_API_KEY=your_gemini_api_key_here
 MONGODB_URL=mongodb://mongodb:27017/
+```env
+GEMINI_API_KEY=your_gemini_api_key_here
+MONGODB_URL=mongodb://localhost:27017/
+```
 
-# 6. Running the Application with Docker
-# Step 1: Download the project
+## 6. Running the Application with Docker
+### Step 1: Download the project
 Download or clone the project repository and open the project folder in a terminal.
 
-# Step 2: Configure the environment
+### Step 2: Configure the environment
 Create the `.env` file as described in Section 5.
 
-# Step 3: Download the Docker images
+### Step 3: Download the Docker images
 Run:
-    `docker compose pull`
+```bash
+docker compose pull
+```
+
 This downloads the published frontend and backend images from Docker Hub.
 
 # Step 4: Start the application
